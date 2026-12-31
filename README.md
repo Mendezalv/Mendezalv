@@ -22,7 +22,7 @@
 <div style="background-color:#111; padding:20px 25px; border-radius:12px;">
 
 <pre>
-◈  Class     →  Backend 
+◈  Class     →  Backend & AI Agents 
 ◈  Origin    →  Brazil 🇧🇷
 </pre>
 
@@ -52,7 +52,7 @@
 
 ## About Me
 
-> Software Engineering student at the University of Brasília (UnB) and Trainee at CJR, focused on backend architecture, intelligent API integrations, and scalable systems. Passionate about applying Clean Code, Domain-Driven Design (DDD), and modern ecosystems (Java/Spring & Python/FastAPI) to solve complex problems.
+> Software Engineering student at the University of Brasília (UnB) and Developer at CJR, focused on backend development and Al agents - building APIs that connect LLMs to real systems with Java/ Spring and Python. Interested in Clean Code, API design, and applying Al to solve practical problems.
 
 <br/><br/>
 ## Technologies
@@ -64,6 +64,7 @@
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
 ![FastAPI](https://img.shields.io/badge/FastAPI-111?style=for-the-badge&logo=fastapi&logoColor=FFFFFF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
+![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=mysql&logoColor=FFFFFF)
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=docker&logoColor=FFFFFF)
 ![Redis](https://img.shields.io/badge/Redis-111?style=for-the-badge&logo=redis&logoColor=FFFFFF)
 ![Git](https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git&logoColor=FFFFFF)
